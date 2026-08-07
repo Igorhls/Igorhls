@@ -36,7 +36,7 @@ Aqui estão as principais linguagens e tecnologias que utilizo nos meus projetos
 
 ### 📈 Projeto em Destaque
 
-*   **[GeoBDG](https://github.com/Igorhls/serido_geodb):** *(Escreva aqui uma frase curta sobre o projeto. Ex: Desenvolvimento de um banco de dados geográfico / sistema de mapeamento para a região do Seridó utilizando Python).*
+*   **[GeoBDG](https://github.com/Igorhls/serido_geodb):**
 
 ---
 
