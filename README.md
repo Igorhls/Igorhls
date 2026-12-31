@@ -36,8 +36,8 @@ Aqui estão as principais linguagens e tecnologias que utilizo nos meus projetos
 
 ### 📈 Projeto em Destaque
 
-*   **[GeoBDG](https://github.com/Igorhls/serido_geodb):**
-*   **[VesperaSCI](https://github.com/Igorhls/vespera-sci):**
+*   **[GeoBDG](https://github.com/Igorhls/serido_geodb).**
+*   **[VesperaSCI](https://github.com/Igorhls/vespera-sci).**
 
 ---
 
